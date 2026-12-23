@@ -12,6 +12,7 @@ Chief Accountant with 5+ years of experience in financial accounting, reporting,
 - Payroll, attendance, and GOSI social insurance tracking
 - VAT preparation and tax compliance support
 - E-commerce platform settlements and sales reporting
+- Power BI dashboards for finance and sales (DAX measures, data modeling, executive reporting)
 
 ## Systems & Tools
 
@@ -21,6 +22,7 @@ Chief Accountant with 5+ years of experience in financial accounting, reporting,
 - Golden Asseal
 - Advanced Excel
 - Google Sheets
+- Power BI (DAX, Power Query, data modeling)
 
 ## Projects
 
@@ -58,8 +60,11 @@ Problem: VAT inputs and outputs needed accurate classification and timely filing
 Problem: Receivables and payables needed clear aging visibility to manage collections and payments. Solution: Prepared aging reports and follow-up schedules for customers and suppliers. Tools: Advanced Excel, Google Sheets, accounting systems.
 
 
+### Power BI Finance & Sales Dashboard
+Problem: Management needed one clear view of sales, profit, expenses, and margin across months, channels, and categories. Solution: Built a Power BI-style executive dashboard with KPI cards, slicers, DAX measures, and a clean star-schema data model, plus simple Arabic insights under the dashboard. Tools: Power BI, DAX, Power Query, Advanced Excel. Project: [powerbi-finance-dashboard](https://github.com/mustafaelsayed26/accounting-systems-portfolio/tree/main/powerbi-finance-dashboard) — packages $49 / $99 / $149.
+
 ## Free demos & full versions
 
 Free demo versions of these accounting systems are available here on GitHub — explore the pinned repositories: [accounting-systems-portfolio](https://github.com/mustafaelsayed26/accounting-systems-portfolio), [payroll-attendance-system](https://github.com/mustafaelsayed26/payroll-attendance-system), and [platform-settlements-reconciliation](https://github.com/mustafaelsayed26/platform-settlements-reconciliation).
 
-The full versions are available for purchase on Gumroad: https://elsayed26.gumroad.com — individual systems are priced at $19–$49, and the complete bundle is $149.
+The full versions are available for purchase on Gumroad: https://elsayed26.gumroad.com — individual systems are priced at $19–$49, the Power BI dashboard is $49, and the complete bundle is $179.
