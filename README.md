@@ -56,3 +56,10 @@ Problem: VAT inputs and outputs needed accurate classification and timely filing
 
 ### AR/AP Management & Aging Reports
 Problem: Receivables and payables needed clear aging visibility to manage collections and payments. Solution: Prepared aging reports and follow-up schedules for customers and suppliers. Tools: Advanced Excel, Google Sheets, accounting systems.
+
+
+## Free demos & full versions
+
+Free demo versions of these accounting systems are available here on GitHub — explore the pinned repositories: [accounting-systems-portfolio](https://github.com/mustafaelsayed26/accounting-systems-portfolio), [payroll-attendance-system](https://github.com/mustafaelsayed26/payroll-attendance-system), and [platform-settlements-reconciliation](https://github.com/mustafaelsayed26/platform-settlements-reconciliation).
+
+The full versions are available for purchase on Gumroad: https://elsayed26.gumroad.com — individual systems are priced at $19–$49, and the complete bundle is $149.
